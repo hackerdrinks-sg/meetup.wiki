@@ -5,6 +5,7 @@
 ## Who
 
 - Ruiwen
+- David
 - Ivan Foong
 - Nikhil
 - Siawyoung
@@ -18,4 +19,11 @@
 - Andana
 - Kai Yuan
 - Neng Giin
+- Shaoming
+- Victor
+- Davis
+- Lirong
+- Bruce
+- Tianxiong
+- Frieda
 - more!
