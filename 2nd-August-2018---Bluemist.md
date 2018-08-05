@@ -1,0 +1,21 @@
+## Where
+
+2 AUG 2018, THURSDAY, 7PM - BLUEMIST CAFE, 7 TANJONG PAGAR PLAZA #01-03, SINGAPORE 081007
+
+## Who
+
+- Ruiwen (Ultimate)
+- Ivan Foong (SP Digital)
+- Nikhil (SP Digital)
+- Siawyoung (SP Digital)
+- Chunrong
+- Hii Yong Lian
+- Sha
+- Sha's friend
+- Conor
+- Eric
+- Choonkeat
+- Andana
+- Kai Yuan
+- Neng Giin
+- more!
