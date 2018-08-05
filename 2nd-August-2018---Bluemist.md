@@ -4,10 +4,10 @@
 
 ## Who
 
-- Ruiwen (Ultimate)
-- Ivan Foong (SP Digital)
-- Nikhil (SP Digital)
-- Siawyoung (SP Digital)
+- Ruiwen
+- Ivan Foong
+- Nikhil
+- Siawyoung
 - Chunrong
 - Hii Yong Lian
 - Sha
