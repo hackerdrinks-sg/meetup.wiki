@@ -25,5 +25,5 @@
 - Lirong
 - Bruce
 - Tianxiong
-- Frieda
+- Frieder
 - more!
