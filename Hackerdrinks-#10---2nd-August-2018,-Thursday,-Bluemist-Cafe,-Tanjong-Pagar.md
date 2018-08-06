@@ -4,6 +4,8 @@
 
 ## Who
 
+22 drinkers and more!
+
 - Ruiwen
 - David
 - Ivan Foong
